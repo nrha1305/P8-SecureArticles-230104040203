@@ -333,7 +333,7 @@ user → hanya resource miliknya
 -----
 
 ## 🔒 Security Hardening
-
+```bash
 ✔ Input validation (Joi)
 ✔ Password hashing (bcrypt)
 ✔ JWT Authentication
@@ -342,14 +342,16 @@ user → hanya resource miliknya
 ✔ CORS policy
 ✔ Error hygiene
 ✔ Environment secrets
+```
 
 ## 📊 Observability
-
+```bash
 ✔ Structured logging (Pino)
 ✔ Correlation-ID
 ✔ Request duration logging
 ✔ Health Check
 ✔ Swagger Documentation
+```
 
 ## 📸 Evidence Screenshot
 
